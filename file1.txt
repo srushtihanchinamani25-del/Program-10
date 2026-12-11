@@ -1,2 +1,2 @@
 First Git commit
-First Git commit
+Second Git commit
